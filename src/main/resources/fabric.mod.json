@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "skybomb",
+  "version": "${version}",
+  "name": "Sky Bomb",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.skybomb.SkyBomb"],
+    "client": ["com.skybomb.client.SkyBombClient"]
+  },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" R ", "ITI", "III"],
+  "key": { "R": "minecraft:redstone_torch", "I": "minecraft:iron_ingot", "T": "minecraft:tnt" },
+  "result": { "id": "skybomb:remote", "count": 1 }
+}
